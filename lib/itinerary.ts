@@ -38,60 +38,6 @@ export interface Day {
   spots: Spot[];
 }
 
-const maps = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
-
-const uenoLunch: Spot["restaurants"] = {
-  title: "⭐️ 우에노역 근처 점심 식사 추천",
-  items: [
-    {
-      name: "카페 스이렌 (CAFÉ Suiren)",
-      location: "국립서양미술관 1층",
-      description: "르 코르뷔지에가 설계한 본관 중정을 바라보며 식사하는 유리 온실 레스토랑입니다. 전시 티켓 없이도 입장 가능해 모네 작품 감상의 여운을 즐기며 비프 스튜나 파스타를 먹기 좋습니다.",
-      tip: "11시 오픈 직후 방문 추천",
-      mapsUrl: maps("CAFÉ すいれん 国立西洋美術館"),
-    },
-    {
-      name: "레스토랑 뮤즈 (RESTAURANT MUSE)",
-      location: "도쿄도 미술관 2층",
-      description: "전면 유리창으로 공원의 녹음이 펼쳐지는 밝은 공간입니다. 150년 노포 '우에노 세이요켄'이 운영하며, 폭신한 달걀이 올라간 오므라이스와 기획전 콜라보 한정 런치가 인기입니다.",
-      mapsUrl: maps("RESTAURANT MUSE 東京都美術館"),
-    },
-    {
-      name: "이치란 아트레 우에노 야마시타구치점",
-      location: "JR 우에노역 야마시타구치 옆",
-      description: "혼자 미술관을 관람할 때 눈치 보지 않고 빠르게 든든한 한 끼를 해결하기 좋은 1인 좌석 돈코츠 라멘 전문점입니다.",
-      tip: "11시 반 이전이나 2시 이후 방문하면 대기를 줄일 수 있어요",
-      mapsUrl: maps("一蘭 アトレ上野山下口店"),
-    },
-    {
-      name: "스타벅스 커피 우에노온시공원점",
-      location: "우에노 공원 중앙 광장",
-      description: "공원 풍경과 어우러지는 목재 건축 콘셉트 스토어입니다. 가벼운 점심 겸 휴식으로 계절 한정 케이크와 샌드위치, 커피를 야외 테라스에서 즐기기 좋습니다.",
-      mapsUrl: maps("スターバックス コーヒー 上野恩賜公園店"),
-    },
-    {
-      name: "우에노 세이요켄 본점",
-      location: "우에노 공원 시노바즈 연못가",
-      description: "1872년 창업해 메이지 시대 문호와 예술가들이 즐겨 찾던 클래식 양식당입니다. 1층 캐주얼 다이닝 '그릴'에서 시그니처 하야시라이스나 비프 스튜를 맛볼 수 있습니다.",
-      mapsUrl: maps("上野精養軒 本店"),
-    },
-    {
-      name: "우에노 양식 토야마 (上野洋食 遠山)",
-      location: "우에노 공원 입구 '우에노노모리 사쿠라테라스' 2층 (JR 우에노역 시노바즈 출구 앞)",
-      description: "프렌치 요리를 익히고 교토 양식 명가에서 경험을 쌓은 셰프가 프렌치 감각을 더한 일본식 양식(요쇼쿠)을 내는 곳입니다. 밥과 잘 어울리는 진한 소스의 함박스테이크가 인기 메뉴입니다.",
-      tip: "런치 11:00~15:00 (L.O. 14:00)",
-      mapsUrl: maps("上野洋食 遠山 上野の森さくらテラス"),
-    },
-    {
-      name: "니혼바시 스시도코로 니노미야 우에노점 (日本橋 すし処 二ノ宮)",
-      location: "UENO3153 빌딩 2층 (JR 우에노역 시노바즈 출구에서 도보 30초)",
-      description: "니혼바시에 본점을 둔 스시 전문점의 우에노 지점입니다. 미술관 관람 전후로 우에노역 바로 앞에서 정갈한 스시 런치를 즐기기 좋습니다.",
-      tip: "매일 11:00~23:00 영업 · 런치 약 4,000엔",
-      mapsUrl: maps("日本橋 すし処 二ノ宮 上野店"),
-    },
-  ],
-};
-
 const NARITA_T1_MAPS = "https://www.google.com/maps/search/?api=1&query=成田国際空港+第1ターミナル";
 
 export const days: Day[] = [
@@ -167,7 +113,7 @@ export const days: Day[] = [
     transport: "🚌 전용차량 이동",
     summary: ["우에노모리 미술관 신시내티전", "쿠사마 야요이 뮤지엄", "솜포 미술관 마르케전", "팀랩 하마리큐"],
     breakfast: "호텔식",
-    lunch: "자유식",
+    lunch: "현지식",
     dinner: "무제한 스키야키",
     accommodation: "호텔 메트로폴리탄 이케부쿠로",
     hotelMapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotel+Metropolitan+Tokyo+Ikebukuro",
@@ -188,7 +134,7 @@ export const days: Day[] = [
         imagePath: "/images/uenomori-cincinnati.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=上野の森美術館",
       },
-      { kind: "meal", time: "12:30", name: "점심 자유식 · 우에노역", restaurants: uenoLunch },
+      { kind: "meal", time: "12:00", name: "점심식사 (현지식)" },
       {
         kind: "museum",
         time: "14:00",
