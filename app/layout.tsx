@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: homeTitle,
     description:
-      "오르세 · 루브르 · 터너 특별전부터 쿠사마 야요이 뮤지엄, 하코네 폴라 미술관까지. 12/10(목)~12/13(일) 3박 4일, 아트프렌즈 ART FRIENDS와 함께하는 미술관 여행 일정표입니다.",
+      "오르세 · 루브르 · 터너 특별전부터 쿠사마 야요이 뮤지엄, 팀랩 하마리큐, 하코네 폴라 미술관까지. 12/10(목)~12/13(일) 3박 4일, 아트프렌즈 ART FRIENDS와 함께하는 미술관 여행 일정표입니다.",
     path: "/",
   }),
   title: { default: homeTitle, template: `%s | ${siteName}` },

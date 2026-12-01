@@ -66,10 +66,9 @@
 ## 주요 기능
 
 - 일자별 타임라인 일정 (미술관 · 식사 · 이동을 다른 모양으로 구분)
-- 도슨트 프로필 카드 (홈 항공편, 3일차 팀별 일정)
 - 각 스팟 구글맵 길찾기 버튼
 - 일자별 식사 · 숙소 정보, 이전 · 다음 일차 이동
-- 도슨트 전화 버튼 · 카카오채널 문의
+- 인솔자 전화 버튼 · 카카오채널 문의
 - 비짓재팬웹 안내 및 일본 내 연락처 입력값 복사
 - 글자 크기 조절 (5060 세대 접근성 고려)
 - 인쇄 / PDF 저장
@@ -93,8 +92,6 @@ npm run dev
 일정 데이터는 모두 `lib/itinerary.ts` 한 파일에 있습니다. 홈의 "일정 한눈에 보기"와 일자별 페이지가 이 파일을 함께 사용합니다.
 
 - `days` — 일차별 일정. `weekday`는 한 글자(`"목"`)로 적고, 화면에는 "목요일"로 표시됩니다.
-- `flights` — 도슨트팀별 항공편
-- `docents` — 도슨트 팀 이름 · 프로필 이미지 · 프로필 대체 텍스트
 
 각 스팟은 `kind`에 따라 다르게 표시됩니다.
 
@@ -106,17 +103,15 @@ npm run dev
 | `meal` | 식사 한 줄 |
 | `move` | 이동 상자 (`description`에 부가 설명) |
 
-한 팀만 가는 일정은 스팟에 `docent: "lee"` 또는 `docent: "chae"`를 적으면, 카드에 "○○○ 도슨트팀 일정" 표시와 도슨트 프로필이 함께 나옵니다.
-
 그 밖의 수정 위치:
 
 | 내용 | 파일 |
 |---|---|
 | 헤더 (로고 · 사이트 이름) | `components/layout/TopBar.tsx` |
 | 홈 상단 배너 · 미술관 목록 | `components/home/HeroBanner.tsx` |
-| 투어 요약 · 항공편 · 도슨트 프로필 | `components/home/TourSummaryCard.tsx` |
+| 투어 요약 · 만남/해산 장소 | `components/home/TourSummaryCard.tsx` |
 | 포함 · 불포함 | `components/home/InclusionAccordion.tsx` |
-| 도슨트 연락처 (홈) | `components/home/ContactCTA.tsx` |
+| 인솔자 연락처 (홈) | `components/home/ContactCTA.tsx` |
 | 여행 정보 · 연락처 · 비상연락처 | `app/info/page.tsx` |
 | 비짓재팬웹 안내 | `components/info/VisitJapanWeb.tsx` |
 | 사이트 이름 · 공유 미리보기 | `lib/seo.ts`, `app/layout.tsx` |
