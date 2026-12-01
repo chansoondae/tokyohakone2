@@ -151,6 +151,11 @@ export const days: Day[] = [
         imagePath: "/images/paul-bocuse-dinner.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=ブラッスリー+ポール・ボキューズ+ミュゼ",
       },
+      {
+        kind: "move",
+        time: "20:00",
+        name: "숙소 도착 · 호텔 메트로폴리탄 이케부쿠로",
+      },
     ],
   },
   {
@@ -168,6 +173,7 @@ export const days: Day[] = [
     hotelMapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotel+Metropolitan+Tokyo+Ikebukuro",
     hotelImagePath: "/images/metropolitanikebukuro.jpg",
     spots: [
+      { kind: "meal", time: "06:30", name: "조식 · 호텔 1층 (06:30부터 이용 가능, 식권 지참)" },
       {
         kind: "move",
         time: "09:30",
@@ -226,6 +232,7 @@ export const days: Day[] = [
     hotelMapsUrl: "https://www.google.com/maps/search/?api=1&query=すすきの原+一の湯",
     hotelImagePath: "/images/susukinohara-ichinoyu.jpg",
     spots: [
+      { kind: "meal", time: "06:30", name: "조식 · 호텔 1층 (06:30부터 이용 가능, 식권 지참)" },
       {
         kind: "move",
         time: "09:30",

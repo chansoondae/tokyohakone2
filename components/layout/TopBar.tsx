@@ -24,7 +24,7 @@ export function TopBar() {
           </svg>
           <span className="flex flex-col leading-tight min-w-0">
             <span className="font-serif font-bold text-[15px] tracking-tight truncate">도쿄 하코네 아트 투어</span>
-            <span className="text-[11px] font-medium text-accent truncate">도슨트와 함께하는 미술관 여행</span>
+            <span className="text-[11px] font-medium text-accent truncate">차순과 함께하는 미술관 여행</span>
           </span>
         </Link>
         <div className="flex items-center shrink-0">
