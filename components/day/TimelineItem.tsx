@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { Bus, ChevronDown, MapPin, Plane, Utensils } from "lucide-react";
+import Link from "next/link";
+import { Bus, ChevronDown, ChevronRight, MapPin, Plane, Utensils } from "lucide-react";
 import { DocentButton } from "@/components/common/DocentButton";
 import { GoogleMapsButton } from "@/components/common/GoogleMapsButton";
 import { type Spot } from "@/lib/itinerary";
@@ -144,6 +145,20 @@ export function TimelineItem({ spot, hasImage, isLast }: Props) {
               </p>
             )}
           </div>
+
+          {spot.notice && (
+            <div className="rounded-xl bg-accent-soft/60 px-3 py-3 space-y-1.5">
+              <p className="text-sm font-bold">{spot.notice.title}</p>
+              <p className="text-sm text-ink-sub leading-relaxed">{spot.notice.text}</p>
+              <Link
+                href={spot.notice.href}
+                className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-accent"
+              >
+                {spot.notice.linkLabel}
+                <ChevronRight className="h-4 w-4" />
+              </Link>
+            </div>
+          )}
 
           {spot.description && (
             <p className="text-sm text-ink-sub leading-relaxed whitespace-pre-line">{spot.description}</p>

@@ -52,7 +52,7 @@ function CopyRow({ label, value }: { label: string; value: string }) {
 
 export function VisitJapanWeb() {
   return (
-    <section className="bg-card rounded-2xl border border-line p-4 space-y-4">
+    <section id="visit-japan-web" className="scroll-mt-20 bg-card rounded-2xl border border-line p-4 space-y-4">
       <div>
         <p className="text-xs font-bold tracking-[0.18em] text-accent">출발 전 필수</p>
         <h2 className="font-serif font-bold text-lg mt-1">비짓재팬웹 (Visit Japan Web)</h2>
