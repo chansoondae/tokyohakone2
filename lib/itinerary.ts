@@ -10,6 +10,7 @@ export interface Spot {
   address?: string;
   imagePath?: string;
   mapsUrl?: string;
+  docentUrl?: string; // 오디오 도슨트 링크
   restaurants?: { title: string; items: Restaurant[] }; // 자유식 추천 식당
 }
 
@@ -74,6 +75,7 @@ export const days: Day[] = [
         address: "8-36 Uenokoen, Taito City, Tokyo 110-0007",
         imagePath: "/images/tobikan-orsay.jpg",
         mapsUrl: "https://maps.app.goo.gl/eGVQ4mZYER1mi7E6A",
+        docentUrl: "https://artdocent.co.kr/orsay-2026",
       },
       {
         kind: "move",
@@ -109,9 +111,9 @@ export const days: Day[] = [
     weekday: "금",
     date: "12월 11일",
     dow: "FRI",
-    region: "우에노 · 신주쿠 · 하마리큐",
+    region: "우에노 · 신주쿠 · 이케부쿠로",
     transport: "🚌 전용차량 이동",
-    summary: ["우에노모리 미술관 신시내티전", "쿠사마 야요이 뮤지엄", "솜포 미술관 마르케전", "팀랩 하마리큐"],
+    summary: ["우에노모리 미술관 신시내티전", "쿠사마 야요이 뮤지엄", "솜포 미술관 마르케전"],
     breakfast: "호텔식",
     lunch: "현지식",
     dinner: "무제한 스키야키",
@@ -133,6 +135,7 @@ export const days: Day[] = [
         description: "미국 신시내티 미술관의 서양 근대미술 84점이 일본에 왔으며, 그중 81점이 일본 첫 공개입니다. 신고전주의부터 입체주의까지 4개 장으로 구성됩니다.\n\n코로, 쿠르베, 마네, 세잔, 모네, 르누아르, 고흐, 고갱, 피카소, 모딜리아니, 샤갈 등의 작품이 나오며, 고흐 최만년의 〈포플러 숲 속의 두 사람〉(1890), 마네 〈경마장의 여인들〉, 르누아르 〈건지섬의 안개〉가 대표작입니다.\n\n전시 기간 2026.10.10 ~ 2027.1.10",
         imagePath: "/images/uenomori-cincinnati.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=上野の森美術館",
+        docentUrl: "https://artdocent.co.kr/cincinnati-2026",
       },
       { kind: "meal", time: "12:00", name: "점심식사 (현지식)" },
       {
@@ -156,24 +159,8 @@ export const days: Day[] = [
         mapsUrl: "https://maps.app.goo.gl/o9QZba5NUw8gpxsb8",
       },
       {
-        kind: "museum",
-        time: "18:00",
-        name: "팀랩 하마리큐",
-        exhibition: "밤의 하마리큐 정원이 아트 공간으로",
-        description: "에도 시대 쇼군 가문의 정원이었던 하마리큐 온시 정원(국가 특별명승·특별사적)이 밤이 되면 팀랩의 야외 아트 공간으로 바뀝니다. 작품들은 사람의 움직임과 바람·비 같은 자연에 반응해 계속 모습이 달라집니다.\n\n👀 주요 작품\n· 〈생생유전 기둥〉 ― 바람·비·습도에 따라 높이와 움직임이 계속 바뀌는 빛의 기둥\n· 〈자립하면서도 호응하는 생명〉 ― 사람이 밀거나 비바람에 쓰러지면 빛과 소리를 내고, 주변 오브젝트와 나무로 퍼져 나가는 알 모양 오브젝트\n· 〈호응하는 나무들〉 ― 사람이 다가가면 빛나고 소리를 내며 옆 나무로 반응을 전하는 나무들\n· 〈빛의 구체 결정〉 ― 보는 사람의 인식 속에서만 존재하는 빛의 구체\n· 〈삼백 년의 소나무〉 ― 1709년경 심어진 것으로 전해지는 흑송\n\n🧥 바닷가 야외 정원이라 밤에는 꽤 춥습니다. 모자·장갑·두꺼운 외투를 챙기세요. 길이 어둡고 고르지 않아 운동화를 권합니다.\n\n📷 사진·영상 촬영 가능 (플래시·삼각대·셀카봉 불가) · 음식물 반입 불가 · 50cm 넘는 큰 가방 반입 불가 · 한 번 나가면 재입장 불가\n\n☔ 비가 와도 진행하지만, 날씨에 따라 일부 작품은 운영하지 않을 수 있습니다.\n\n운영 시간 18:00~21:15 (마지막 입장 20:30)\n전시 기간 2026.11.25 ~ 12.24",
-        address: "東京都中央区浜離宮庭園1-1 (浜離宮恩賜庭園)",
-        imagePath: "/images/teamlab.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=浜離宮恩賜庭園",
-      },
-      {
-        kind: "move",
-        time: "19:00",
-        name: "하마리큐 → 이케부쿠로 이동",
-        description: "약 1시간 관람 후 바로 출발",
-      },
-      {
         kind: "meal",
-        time: "20:00",
+        time: "18:00",
         name: "저녁식사 · 무제한 스키야키 (모모파라다이스)",
         imagePath: "/images/momoparadise-ikebukuro.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=モーモーパラダイス+池袋",
@@ -210,6 +197,7 @@ export const days: Day[] = [
         address: "7-7 Uenokoen, Taito City, Tokyo 110-0007",
         imagePath: "/images/nmwa-turner.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=7-7+Uenokoen,+Taito+City,+Tokyo+110-0007",
+        docentUrl: "https://artdocent.co.kr/turner-2026",
       },
       { kind: "meal", time: "13:00", name: "점심식사 (현지식)" },
       {

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ContactCTA } from "@/components/home/ContactCTA";
+import { AudioDocents } from "@/components/info/AudioDocents";
 import { VisitJapanWeb } from "@/components/info/VisitJapanWeb";
 import { pageMetadata } from "@/lib/seo";
 
@@ -27,7 +28,7 @@ const sections = [
   {
     emoji: "👕",
     title: "옷차림",
-    content: "12월 초 도쿄는 초겨울 날씨로, 낮 12°C 안팎에 아침저녁은 5°C 안팎까지 내려갑니다. 산간 지역인 하코네는 더 추워 아침저녁 영하 가까이 떨어질 수 있으니 따뜻한 외투와 겹쳐 입을 옷을 챙기세요. 2일차 저녁 팀랩 하마리큐는 바닷가 야외 정원에서 밤에 관람하니 모자·장갑도 있으면 좋습니다. 미술관 관람이 많으므로 편한 신발 필수입니다.",
+    content: "12월 초 도쿄는 초겨울 날씨로, 낮 12°C 안팎에 아침저녁은 5°C 안팎까지 내려갑니다. 산간 지역인 하코네는 더 추워 아침저녁 영하 가까이 떨어질 수 있으니 따뜻한 외투와 겹쳐 입을 옷을 챙기세요. 미술관 관람이 많으므로 편한 신발 필수입니다.",
   },
   {
     emoji: "🍽️",
@@ -58,6 +59,8 @@ export default function InfoPage() {
       <ContactCTA />
 
       <VisitJapanWeb />
+
+      <AudioDocents />
 
       <section className="bg-card rounded-2xl border border-line divide-y divide-line">
         {sections.map((s) => (

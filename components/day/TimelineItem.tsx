@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Bus, ChevronDown, MapPin, Plane, Utensils } from "lucide-react";
+import { DocentButton } from "@/components/common/DocentButton";
 import { GoogleMapsButton } from "@/components/common/GoogleMapsButton";
 import { type Spot } from "@/lib/itinerary";
 
@@ -166,7 +167,12 @@ export function TimelineItem({ spot, hasImage, isLast }: Props) {
             </p>
           )}
 
-          {spot.mapsUrl && <GoogleMapsButton url={spot.mapsUrl} />}
+          {(spot.docentUrl || spot.mapsUrl) && (
+            <div className="flex flex-wrap gap-2">
+              {spot.docentUrl && <DocentButton url={spot.docentUrl} />}
+              {spot.mapsUrl && <GoogleMapsButton url={spot.mapsUrl} />}
+            </div>
+          )}
         </div>
       </article>
     </Rail>
